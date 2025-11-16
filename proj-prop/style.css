@@ -1,0 +1,142 @@
+/* style_sobrevivencialismo.css - Versão Final: Fundo Vermelho Escuro (#900), Texto Preto, Fontes Grandes */
+
+/* Definições Gerais */
+body {
+    /* Fundo principal: Vermelho Bordô Escuro */
+    background-color: #900000; 
+    /* Cor do texto principal: Preto, o que só será visível nos elementos com fundo branco. */
+    color: #000000; 
+    font-family: 'Arial', sans-serif;
+    line-height: 1.7; 
+    margin: 0;
+    padding: 0;
+    /* FONTE BASE GRANDE E BEM VISÍVEL */
+    font-size: 18px; 
+}
+
+/* Container principal (o bloco de texto) - Fundo Branco para legibilidade do texto preto */
+main {
+    max-width: 950px; 
+    margin: 20px auto;
+    padding: 30px; 
+    background-color: #FFFFFF;
+    border: 1px solid #000000;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+/* Cabeçalho e Títulos */
+header {
+    background-color: #000000; /* Fundo preto no topo */
+    padding: 25px 0;
+    text-align: center;
+    border-bottom: 7px solid #FF0000;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #FF0000; /* Vermelho Puro sobre o fundo preto */
+    font-size: 3.5em; 
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+h2 {
+    color: #000000;
+    background-color: #DDDDDD;
+    padding: 12px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-left: 15px solid #FF0000;
+    font-size: 1.8em; 
+}
+
+h3 {
+    color: #444444; 
+    border-bottom: 1px dashed #FF0000;
+    padding-bottom: 8px;
+    margin-top: 30px;
+    font-size: 1.4em; 
+}
+
+/* Bloco de Destaque (Ação Imediata) */
+.destaque {
+    background-color: #FF0000; /* Fundo Vermelho Puro para MÁXIMO destaque! */
+    border: 3px solid #000000; 
+    padding: 25px;
+    margin: 30px 0;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+    color: #FFFFFF; /* Texto BRANCO para contraste sobre o vermelho */
+}
+
+.destaque h2 {
+    background-color: transparent;
+    color: #000000; 
+    border-left: none;
+    text-align: center;
+}
+
+.destaque ul {
+    list-style-type: none; 
+    padding: 0;
+}
+
+.destaque li {
+    background-color: #CC4444; 
+    margin-bottom: 12px;
+    padding: 12px;
+    border-left: 6px solid #000000;
+    font-size: 1.1em; 
+}
+
+/* Listas ordenadas (para procedimentos) */
+ol {
+    margin-left: 20px;
+    padding: 20px;
+    background-color: #F0F0F0;
+    border: 2px dashed #CC0000;
+    font-size: 1em; 
+}
+
+ol li {
+    margin-bottom: 12px;
+    color: #000000;
+}
+
+/* Figuras e Imagens */
+figure {
+    margin: 25px 0;
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #000000;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+    display: block; 
+    margin: 0 auto;
+}
+
+/* AJUSTE ESPECÍFICO PARA A IMAGEM DA HORTA */
+.figura-plantio img {
+    max-width: 70%; /* Diminui a imagem da horta para 70% */
+}
+
+figcaption {
+    color: #444444;
+    font-style: italic;
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #FFFFFF;
+    font-size: 0.9em; 
+    border-top: 5px solid #FF0000;
+    margin-top: 60px;
+    background-color: #000000;
+}
